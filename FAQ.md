@@ -1,0 +1,1 @@
+The RawGit FAQ is now [here](https://github.com/modulexcite/rawgit/blob/master/FAQ.md).
